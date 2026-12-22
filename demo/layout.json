@@ -1,0 +1,149 @@
+{
+  "chars": "\n。一上下书了云亮传停傍光冬几叶后吹味园在场城墙声夏夜天太安小屋巷挂摇操映春晃晒晚晨有杏来枝柳校桌橘檐正气水河清湖滴灯照猫白的着秋空窗色草落西趴车轻边过道里铃银长阳阵雨雪青面页风，",
+  "layers": 2,
+  "dim": 64,
+  "heads": 2,
+  "context": 64,
+  "ff": 256,
+  "vocab_slots": 128,
+  "weights_crc32": "8c452c18",
+  "weights_bytes": 118784,
+  "lut_crc32": "e5c504f8",
+  "tensors": {
+    "tok": {
+      "offset": 0,
+      "shape": [
+        128,
+        64
+      ],
+      "nbytes": 8192,
+      "frac": 9
+    },
+    "pos": {
+      "offset": 8192,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.0.q": {
+      "offset": 12288,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.0.k": {
+      "offset": 16384,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.0.v": {
+      "offset": 20480,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.0.o": {
+      "offset": 24576,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 10
+    },
+    "blocks.0.up": {
+      "offset": 28672,
+      "shape": [
+        256,
+        64
+      ],
+      "nbytes": 16384,
+      "frac": 9
+    },
+    "blocks.0.down": {
+      "offset": 45056,
+      "shape": [
+        64,
+        256
+      ],
+      "nbytes": 16384,
+      "frac": 9
+    },
+    "blocks.1.q": {
+      "offset": 61440,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.1.k": {
+      "offset": 65536,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 8
+    },
+    "blocks.1.v": {
+      "offset": 69632,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.1.o": {
+      "offset": 73728,
+      "shape": [
+        64,
+        64
+      ],
+      "nbytes": 4096,
+      "frac": 9
+    },
+    "blocks.1.up": {
+      "offset": 77824,
+      "shape": [
+        256,
+        64
+      ],
+      "nbytes": 16384,
+      "frac": 9
+    },
+    "blocks.1.down": {
+      "offset": 94208,
+      "shape": [
+        64,
+        256
+      ],
+      "nbytes": 16384,
+      "frac": 9
+    },
+    "head": {
+      "offset": 110592,
+      "shape": [
+        128,
+        64
+      ],
+      "nbytes": 8192,
+      "frac": 8
+    }
+  }
+}

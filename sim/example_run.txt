@@ -1,0 +1,7 @@
+case 0 PASS: 64 rows, 128 beats, 704 cycles
+case 1 PASS: 64 rows, 128 beats, 733 cycles
+case 2 PASS: 64 rows, 128 beats, 743 cycles
+case 3 PASS: 64 rows, 128 beats, 733 cycles
+case 4 PASS: 64 rows, 128 beats, 738 cycles
+case 5 PASS: 64 rows, 128 beats, 733 cycles
+PASS: 384/384 signed INT32 outputs matched.
